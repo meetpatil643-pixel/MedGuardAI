@@ -1,0 +1,123 @@
+{
+  "notice": "Small demonstration dataset. NOT comprehensive and not reviewed by a pharmacist. Verify against the pack label.",
+  "retrieved_on": "2026-12-16",
+  "medicines": [
+    {
+      "brand_name": "Dolo 650",
+      "aliases": [
+        "Dolo-650",
+        "Dolo650"
+      ],
+      "ingredients": [
+        {
+          "name": "paracetamol",
+          "strength_mg": 650
+        }
+      ],
+      "source": {
+        "title": "Apollo Pharmacy listing (retailer), Dolo 650, Micro Labs Ltd",
+        "url": "https://www.apollopharmacy.in/ta/otc/dolo-650mg-tablet-15-s"
+      },
+      "generic_name": "paracetamol",
+      "dosage_form": "tablet",
+      "verification_status": "retailer_listing",
+      "last_updated": "2026-12-16"
+    },
+    {
+      "brand_name": "Calpol 500",
+      "aliases": [
+        "Calpol-500",
+        "Calpol500"
+      ],
+      "ingredients": [
+        {
+          "name": "paracetamol",
+          "strength_mg": 500
+        }
+      ],
+      "source": {
+        "title": "GSK India prescribing information, Calpol",
+        "url": "https://india-pharma.gsk.com/media/6355/calpol-tablets-oral-suspension-and-paediatric-drops.pdf"
+      },
+      "generic_name": "paracetamol",
+      "dosage_form": "tablet",
+      "verification_status": "manufacturer_document",
+      "last_updated": "2026-12-16"
+    },
+    {
+      "brand_name": "Calpol 650",
+      "aliases": [
+        "Calpol-650",
+        "Calpol650"
+      ],
+      "ingredients": [
+        {
+          "name": "paracetamol",
+          "strength_mg": 650
+        }
+      ],
+      "source": {
+        "title": "GSK India prescribing information, Calpol",
+        "url": "https://india-pharma.gsk.com/media/6355/calpol-tablets-oral-suspension-and-paediatric-drops.pdf"
+      },
+      "generic_name": "paracetamol",
+      "dosage_form": "tablet",
+      "verification_status": "manufacturer_document",
+      "last_updated": "2026-12-16"
+    },
+    {
+      "brand_name": "Combiflam",
+      "aliases": [],
+      "ingredients": [
+        {
+          "name": "ibuprofen",
+          "strength_mg": 400
+        },
+        {
+          "name": "paracetamol",
+          "strength_mg": 325
+        }
+      ],
+      "source": {
+        "title": "Sanofi India prescribing information, Combiflam Tablets (Jan 2026)",
+        "url": "https://www.sanofi.com/assets/countries/india/docs/consumer-healthcare/for-healthcare-professionals/products-information/Combiflam-Tablets-API---Jan-2026.pdf"
+      },
+      "generic_name": "ibuprofen + paracetamol",
+      "dosage_form": "tablet",
+      "verification_status": "manufacturer_document",
+      "last_updated": "2026-12-16",
+      "max_units_per_day": {
+        "value": 3,
+        "min_age_years": 18
+      }
+    },
+    {
+      "brand_name": "Ecosprin 75",
+      "aliases": [
+        "Ecosprin-75",
+        "Ecosprin75"
+      ],
+      "ingredients": [
+        {
+          "name": "aspirin",
+          "strength_mg": 75
+        }
+      ],
+      "source": {
+        "title": "Apollo Pharmacy listing (retailer), Ecosprin 75, USV Pvt Ltd",
+        "url": "https://www.apollopharmacy.in/medicine/ecosprin-75mg-tablet"
+      },
+      "generic_name": "aspirin",
+      "dosage_form": "tablet",
+      "verification_status": "retailer_listing",
+      "last_updated": "2026-12-16"
+    }
+  ],
+  "generic_names": {
+    "paracetamol": "paracetamol",
+    "acetaminophen": "paracetamol",
+    "ibuprofen": "ibuprofen",
+    "aspirin": "aspirin",
+    "warfarin": "warfarin"
+  }
+}

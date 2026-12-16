@@ -1,0 +1,18 @@
+{
+  "notice": "Only the pairs listed here are checked. Absence of a finding does not mean a combination is safe.",
+  "retrieved_on": "2026-12-16",
+  "interactions": [
+    {"ingredients": ["ibuprofen", "warfarin"],
+     "explanation": "The NHS warfarin page lists NSAIDs such as ibuprofen among medicines to be careful with when taking warfarin.",
+     "source": {"title": "NHS: Warfarin", "url": "https://www.nhs.uk/medicines/warfarin/"}},
+    {"ingredients": ["aspirin", "warfarin"],
+     "explanation": "The NHS warfarin page lists aspirin among medicines to be careful with when taking warfarin.",
+     "source": {"title": "NHS: Warfarin", "url": "https://www.nhs.uk/medicines/warfarin/"}},
+    {"ingredients": ["aspirin", "ibuprofen"],
+     "explanation": "The NHS low-dose aspirin page lists other NSAIDs, such as ibuprofen, among medicines that may not mix well with aspirin.",
+     "source": {"title": "NHS: Taking low-dose aspirin with other medicines", "url": "https://www.nhs.uk/medicines/low-dose-aspirin/taking-low-dose-aspirin-with-other-medicines-and-herbal-supplements/"}},
+    {"ingredients": ["paracetamol", "warfarin"],
+     "explanation": "The NHS paracetamol page lists warfarin among medicines that may not mix well with paracetamol.",
+     "source": {"title": "NHS: Taking paracetamol for adults with other medicines", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/taking-paracetamol-for-adults-with-other-medicines-and-herbal-supplements/"}}
+  ]
+}

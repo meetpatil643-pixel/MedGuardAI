@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+*.db
+*.sqlite3
+*.db.key
+
+# Android
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+
+# Secrets
+*.jks
+*.keystore
+
+# Exclude potentially identifiable medical test data
+backend/tests/fixtures/

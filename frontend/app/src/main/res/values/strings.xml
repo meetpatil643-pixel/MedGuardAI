@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name" translatable="false">MedGuard AI</string>
+    <!-- Emulator address of the PC. On a physical phone change it in Patient Profile. -->
+    <string name="default_base_url" translatable="false">http://10.0.2.2:8000/</string>
+</resources>

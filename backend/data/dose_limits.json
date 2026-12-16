@@ -1,0 +1,8 @@
+{
+  "notice": "A limit is applied only when the patient matches its stated scope.",
+  "limits": [
+    {"ingredient": "paracetamol", "max_mg_per_day": 4000, "min_age_years": 18, "min_weight_kg": 50,
+     "scope_note": "Adults weighing 50 kg or more. A lower limit may apply with some health conditions; this API does not assess them.",
+     "source": {"title": "NHS 111 Wales: Paracetamol for adults (8 x 500 mg in 24 hours)", "url": "https://111.wales.nhs.uk/encyclopaedia/p/article/paracetamolforadults/"}}
+  ]
+}

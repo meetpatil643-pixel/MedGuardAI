@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/page" android:fitsSystemWindows="true" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical"><TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="MedGuard AI" android:textSize="28sp" android:textColor="@color/ink" android:textStyle="bold" android:layout_marginTop="4dp" /><ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="@drawable/circle" android:elevation="2dp" android:src="@drawable/ic_user" android:tag="go:Profile" android:contentDescription="Patient profile" /></LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:layout_marginTop="12dp" android:elevation="3dp" android:tag="go:Upload" android:background="@drawable/card" android:gravity="center_vertical"><ImageView android:layout_width="56dp" android:layout_height="56dp" android:padding="12dp" android:background="@drawable/circle_tint" android:src="@drawable/ic_camera" android:importantForAccessibility="no" /><LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="14dp"><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Upload Prescription" android:textSize="22sp" android:textColor="@color/ink" android:textStyle="bold" android:layout_marginTop="4dp" /><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Scan label or photo for safety &amp; fit" android:textSize="14sp" android:textColor="@color/slate" android:layout_marginTop="4dp" /></LinearLayout></LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:layout_marginTop="12dp" android:elevation="3dp" android:tag="go:Schedule" android:background="@drawable/card">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="@drawable/circle_tint" android:src="@drawable/ic_calendar" android:tint="@color/primary" android:importantForAccessibility="no" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="14dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="My Schedule" android:textSize="17sp" android:textColor="@color/ink" android:textStyle="bold" android:layout_marginTop="4dp" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="14sp" android:textColor="@color/slate" android:layout_marginTop="4dp" android:id="@+id/home_schedule" />
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:layout_marginTop="12dp" android:elevation="3dp" android:tag="go:Dose" android:background="@drawable/card">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="@drawable/circle_tint" android:src="@drawable/ic_shield" android:tint="@color/primary" android:importantForAccessibility="no" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="14dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Safety Reports" android:textSize="17sp" android:textColor="@color/ink" android:textStyle="bold" android:layout_marginTop="4dp" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="14sp" android:textColor="@color/slate" android:layout_marginTop="4dp" android:id="@+id/home_safety" />
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:layout_marginTop="12dp" android:elevation="3dp" android:tag="go:History" android:background="@drawable/card">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="@drawable/circle_tint" android:src="@drawable/ic_pill" android:tint="@color/primary" android:importantForAccessibility="no" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="14dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Recent Scans" android:textSize="17sp" android:textColor="@color/ink" android:textStyle="bold" android:layout_marginTop="4dp" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="14sp" android:textColor="@color/slate" android:layout_marginTop="4dp" android:id="@+id/home_recent" />
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:layout_marginTop="12dp" android:elevation="3dp" android:background="@drawable/card">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Weekly Fit Summary" android:textSize="17sp" android:textColor="@color/ink" android:textStyle="bold" android:layout_marginTop="4dp" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Not available yet: the app does not track doses taken." android:textSize="14sp" android:textColor="@color/slate" android:layout_marginTop="4dp" />
+</LinearLayout>
+<com.google.android.material.button.MaterialButton style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Patient Profile" android:tag="go:Profile" android:textAllCaps="false" android:minHeight="56dp" android:layout_marginTop="12dp" app:cornerRadius="28dp" app:icon="@drawable/ic_user" />
+<com.google.android.material.button.MaterialButton style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Caregiver" android:tag="go:Caregiver" android:textAllCaps="false" android:minHeight="56dp" android:layout_marginTop="12dp" app:cornerRadius="28dp" app:icon="@drawable/ic_users" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Demonstration software · Not medical advice" android:textSize="12sp" android:textColor="@color/amber" android:textStyle="bold" android:background="@drawable/chip_amber" android:paddingHorizontal="12dp" android:paddingVertical="5dp" android:layout_marginTop="20dp" android:layout_gravity="center_horizontal" />
+</LinearLayout>
+</ScrollView>
